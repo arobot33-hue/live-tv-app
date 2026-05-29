@@ -1,0 +1,6 @@
+{
+  "name": "Live TV",
+  "description": "A feature-rich Live TV and IPTV stream player for Google TV with M3U playlist import support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
